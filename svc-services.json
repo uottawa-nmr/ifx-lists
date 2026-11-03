@@ -1,11 +1,11 @@
 [
   {
-    "label": "F300-Cry01 — LN2 fill, F300 (per fill)",
-    "value": "F300-Cry01 — LN2 fill, F300 (per fill)"
+    "label": "F300-Cryo-LN2 — F300 Liquid Nitrogen Fill (per fill)",
+    "value": "F300-Cryo-LN2 — F300 Liquid Nitrogen Fill (per fill)"
   },
   {
-    "label": "F300-Cry02 — LHe fill, F300 (per litre)",
-    "value": "F300-Cry02 — LHe fill, F300 (per litre)"
+    "label": "F300-Cryo-LHe — F300 Liquid Helium Fill (per litre)",
+    "value": "F300-Cryo-LHe — F300 Liquid Helium Fill (per litre)"
   },
   {
     "label": "STAFF-TECH — technician time (per hour)",
