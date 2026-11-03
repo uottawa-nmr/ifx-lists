@@ -1,54 +1,80 @@
 [
   {
     "label": "FY26-C01 · 1 May – 28 May 2026",
-    "value": "FY26-C01 · 1 May – 28 May 2026"
+    "value": "FY26-C01 · 1 May – 28 May 2026",
+    "start": "2026-05-01",
+    "end": "2026-05-28"
   },
   {
     "label": "FY26-C02 · 29 May – 25 Jun 2026",
-    "value": "FY26-C02 · 29 May – 25 Jun 2026"
+    "value": "FY26-C02 · 29 May – 25 Jun 2026",
+    "start": "2026-05-29",
+    "end": "2026-06-25"
   },
   {
     "label": "FY26-C03 · 26 Jun – 23 Jul 2026",
-    "value": "FY26-C03 · 26 Jun – 23 Jul 2026"
+    "value": "FY26-C03 · 26 Jun – 23 Jul 2026",
+    "start": "2026-06-26",
+    "end": "2026-07-23"
   },
   {
     "label": "FY26-C04 · 24 Jul – 20 Aug 2026",
-    "value": "FY26-C04 · 24 Jul – 20 Aug 2026"
+    "value": "FY26-C04 · 24 Jul – 20 Aug 2026",
+    "start": "2026-07-24",
+    "end": "2026-08-20"
   },
   {
     "label": "FY26-C05 · 21 Aug – 17 Sep 2026",
-    "value": "FY26-C05 · 21 Aug – 17 Sep 2026"
+    "value": "FY26-C05 · 21 Aug – 17 Sep 2026",
+    "start": "2026-08-21",
+    "end": "2026-09-17"
   },
   {
     "label": "FY26-C06 · 18 Sep – 15 Oct 2026",
-    "value": "FY26-C06 · 18 Sep – 15 Oct 2026"
+    "value": "FY26-C06 · 18 Sep – 15 Oct 2026",
+    "start": "2026-09-18",
+    "end": "2026-10-15"
   },
   {
     "label": "FY26-C07 · 16 Oct – 12 Nov 2026",
-    "value": "FY26-C07 · 16 Oct – 12 Nov 2026"
+    "value": "FY26-C07 · 16 Oct – 12 Nov 2026",
+    "start": "2026-10-16",
+    "end": "2026-11-12"
   },
   {
     "label": "FY26-C08 · 13 Nov – 10 Dec 2026",
-    "value": "FY26-C08 · 13 Nov – 10 Dec 2026"
+    "value": "FY26-C08 · 13 Nov – 10 Dec 2026",
+    "start": "2026-11-13",
+    "end": "2026-12-10"
   },
   {
     "label": "FY26-C09 · 11 Dec 2026 – 7 Jan 2027",
-    "value": "FY26-C09 · 11 Dec 2026 – 7 Jan 2027"
+    "value": "FY26-C09 · 11 Dec 2026 – 7 Jan 2027",
+    "start": "2026-12-11",
+    "end": "2027-01-07"
   },
   {
     "label": "FY26-C10 · 8 Jan – 4 Feb 2027",
-    "value": "FY26-C10 · 8 Jan – 4 Feb 2027"
+    "value": "FY26-C10 · 8 Jan – 4 Feb 2027",
+    "start": "2027-01-08",
+    "end": "2027-02-04"
   },
   {
     "label": "FY26-C11 · 5 Feb – 4 Mar 2027",
-    "value": "FY26-C11 · 5 Feb – 4 Mar 2027"
+    "value": "FY26-C11 · 5 Feb – 4 Mar 2027",
+    "start": "2027-02-05",
+    "end": "2027-03-04"
   },
   {
     "label": "FY26-C12 · 5 Mar – 1 Apr 2027",
-    "value": "FY26-C12 · 5 Mar – 1 Apr 2027"
+    "value": "FY26-C12 · 5 Mar – 1 Apr 2027",
+    "start": "2027-03-05",
+    "end": "2027-04-01"
   },
   {
     "label": "FY26-C13 · 2 Apr – 30 Apr 2027",
-    "value": "FY26-C13 · 2 Apr – 30 Apr 2027"
+    "value": "FY26-C13 · 2 Apr – 30 Apr 2027",
+    "start": "2027-04-02",
+    "end": "2027-04-30"
   }
 ]
